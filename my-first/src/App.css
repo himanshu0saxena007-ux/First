@@ -1,0 +1,12 @@
+.card {
+  border: 1px solid #ddd;
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.car-list {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
